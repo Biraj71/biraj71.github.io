@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BirCyber - Learn Cybersecurity Through Practice. Modern educational platform for real-world cybersecurity skills.">
+    <title>BirCyber | Learn Cybersecurity Through Practice</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <header id="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">
+                <i class="ri-shield-keyhole-fill"></i>
+                <span>BirCyber</span>
+            </a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#domains" class="nav-link">Domains</a></li>
+                    <li class="nav-item"><a href="#roadmap" class="nav-link">Roadmap</a></li>
+                    <li class="nav-item"><a href="#tools" class="nav-link">Tools</a></li>
+                    <li class="nav-item"><a href="#resources" class="nav-link">Resources</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-actions-mobile">
+                    <button class="theme-toggle" aria-label="Toggle Theme"><i class="ri-moon-line"></i></button>
+                    <a href="#domains" class="btn btn-primary">Start Learning</a>
+                </div>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle Theme"><i class="ri-moon-line"></i></button>
+                <a href="#domains" class="btn btn-primary">Start Learning</a>
+                <button class="mobile-toggle" aria-label="Toggle Menu"><i class="ri-menu-line"></i></button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="badge">Master Real-World Security</span>
+                    <h1 class="hero-title">Build Real-World <br><span>Cybersecurity Skills</span></h1>
+                    <p class="hero-subtitle">Learn Cybersecurity Through Practice. BirCyber is the premier modern educational platform dedicated to aspiring security professionals. Move beyond theory and build practical skills.</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#roadmap" class="btn btn-primary btn-lg">Start Learning</a>
+                        <a href="#domains" class="btn btn-outline btn-lg">Explore Domains</a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h4>20+</h4>
+                            <p>Learning Paths</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100+</h4>
+                            <p>Security Tools</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>25+</h4>
+                            <p>Domains</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image reveal fade-left">
+                    <!-- Clean SVG Illustration -->
+                    <svg viewBox="0 0 500 500" class="floating-illustration" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="100" width="400" height="250" rx="16" fill="var(--card-bg)" stroke="var(--border)" stroke-width="2"/>
+                        <rect x="50" y="100" width="400" height="40" rx="16" fill="var(--bg-color)" stroke="var(--border)" stroke-width="2"/>
+                        <circle cx="80" cy="120" r="6" fill="#EF4444"/>
+                        <circle cx="100" cy="120" r="6" fill="#F59E0B"/>
+                        <circle cx="120" cy="120" r="6" fill="#10B981"/>
+                        <path d="M250 180 L250 240 M210 210 L290 210" stroke="var(--primary)" stroke-width="8" stroke-linecap="round" opacity="0.1"/>
+                        <!-- Shield -->
+                        <path d="M250 180 L310 200 L310 260 C310 300 250 330 250 330 C250 330 190 300 190 260 L190 200 Z" fill="var(--primary)"/>
+                        <path d="M240 240 L250 260 L270 230" stroke="#FFF" stroke-width="6" stroke-linecap="round" fill="none"/>
+                        <rect x="200" y="350" width="100" height="10" rx="4" fill="var(--text-muted)"/>
+                        <path d="M220 350 L280 350 L300 380 L200 380 Z" fill="var(--text-muted)"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted Tech (Ticker) -->
+        <section class="tech-ticker section border-bottom">
+            <div class="container">
+                <p class="tech-title">Technologies you will master</p>
+                <div class="ticker-wrapper reveal fade-up">
+                    <div class="ticker-track">
+                        <span><i class="ri-ubuntu-fill"></i> Linux</span>
+                        <span><i class="ri-windows-fill"></i> Windows</span>
+                        <span><i class="ri-terminal-box-fill"></i> Python</span>
+                        <span><i class="ri-anchor-fill"></i> Docker</span>
+                        <span><i class="ri-amazon-fill"></i> AWS</span>
+                        <span><i class="ri-cloud-fill"></i> Azure</span>
+                        <span><i class="ri-router-fill"></i> Wireshark</span>
+                        <span><i class="ri-bug-fill"></i> Burp Suite</span>
+                        <span><i class="ri-radar-fill"></i> Nmap</span>
+                        <span><i class="ri-github-fill"></i> Git</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>About BirCyber</h2>
+                    <p>Our mission is to democratize cybersecurity education by providing accessible, practical, and structured learning paths for the next generation of defenders.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="feature-card reveal fade-up">
+                        <div class="icon-box"><i class="ri-map-pin-line"></i></div>
+                        <h3>Structured Learning</h3>
+                        <p>No more getting lost. Follow curated paths designed by industry experts that take you from zero to job-ready.</p>
+                    </div>
+                    <div class="feature-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="icon-box"><i class="ri-macbook-line"></i></div>
+                        <h3>Hands-on Practice</h3>
+                        <p>Learn by doing. Engage with real-world scenarios, virtual labs, and interactive challenges.</p>
+                    </div>
+                    <div class="feature-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="icon-box"><i class="ri-flight-takeoff-line"></i></div>
+                        <h3>Career Roadmaps</h3>
+                        <p>Whether you want to be a SOC Analyst, Penetration Tester, or Cloud Security Architect, we have a map for you.</p>
+                    </div>
+                    <div class="feature-card reveal fade-up" style="transition-delay: 0.3s;">
+                        <div class="icon-box"><i class="ri-book-read-line"></i></div>
+                        <h3>Industry Resources</h3>
+                        <p>Access cheat sheets, interview prep guides, and the best external resources all aggregated in one place.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Domains Section -->
+        <section id="domains" class="domains section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Cybersecurity Domains</h2>
+                    <p>Explore specialized fields within cybersecurity to find your passion.</p>
+                </div>
+                
+                <div class="domain-grid">
+                    <!-- Domain Card 1 -->
+                    <div class="domain-card reveal fade-up">
+                        <div class="domain-header">
+                            <i class="ri-global-line"></i>
+                            <span class="difficulty beginner">Beginner</span>
+                        </div>
+                        <h3>Web Security</h3>
+                        <p>Learn how to identify and exploit vulnerabilities in web applications like SQLi, XSS, and CSRF.</p>
+                        <div class="domain-meta">
+                            <span><i class="ri-time-line"></i> 4 Weeks</span>
+                            <span>OWASP Top 10, Burp Suite</span>
+                        </div>
+                        <a href="#" class="btn btn-outline w-100">Learn More</a>
+                    </div>
+
+                    <!-- Domain Card 2 -->
+                    <div class="domain-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="domain-header">
+                            <i class="ri-git-network-line"></i>
+                            <span class="difficulty intermediate">Intermediate</span>
+                        </div>
+                        <h3>Network Security</h3>
+                        <p>Understand protocols, traffic analysis, firewalls, and how to defend enterprise networks.</p>
+                        <div class="domain-meta">
+                            <span><i class="ri-time-line"></i> 6 Weeks</span>
+                            <span>Wireshark, Nmap, TCP/IP</span>
+                        </div>
+                        <a href="#" class="btn btn-outline w-100">Learn More</a>
+                    </div>
+
+                    <!-- Domain Card 3 -->
+                    <div class="domain-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="domain-header">
+                            <i class="ri-cloud-windy-line"></i>
+                            <span class="difficulty advanced">Advanced</span>
+                        </div>
+                        <h3>Cloud Security</h3>
+                        <p>Secure infrastructure in AWS, Azure, and GCP. Master IAM, container security, and misconfigurations.</p>
+                        <div class="domain-meta">
+                            <span><i class="ri-time-line"></i> 8 Weeks</span>
+                            <span>AWS, Docker, K8s</span>
+                        </div>
+                        <a href="#" class="btn btn-outline w-100">Learn More</a>
+                    </div>
+
+                    <!-- Domain Card 4 -->
+                    <div class="domain-card reveal fade-up">
+                        <div class="domain-header">
+                            <i class="ri-shield-cross-line"></i>
+                            <span class="difficulty intermediate">Intermediate</span>
+                        </div>
+                        <h3>Blue Team (SOC)</h3>
+                        <p>Defend the fortress. Learn SIEMs, log analysis, incident response, and threat hunting.</p>
+                        <div class="domain-meta">
+                            <span><i class="ri-time-line"></i> 6 Weeks</span>
+                            <span>Splunk, EDR, Threat Intel</span>
+                        </div>
+                        <a href="#" class="btn btn-outline w-100">Learn More</a>
+                    </div>
+
+                    <!-- Domain Card 5 -->
+                    <div class="domain-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="domain-header">
+                            <i class="ri-sword-line"></i>
+                            <span class="difficulty advanced">Advanced</span>
+                        </div>
+                        <h3>Red Team</h3>
+                        <p>Simulate adversary attacks. Master initial access, privilege escalation, and lateral movement.</p>
+                        <div class="domain-meta">
+                            <span><i class="ri-time-line"></i> 10 Weeks</span>
+                            <span>Active Directory, C2</span>
+                        </div>
+                        <a href="#" class="btn btn-outline w-100">Learn More</a>
+                    </div>
+
+                    <!-- Domain Card 6 -->
+                    <div class="domain-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="domain-header">
+                            <i class="ri-bug-line"></i>
+                            <span class="difficulty advanced">Advanced</span>
+                        </div>
+                        <h3>Malware Analysis</h3>
+                        <p>Reverse engineer malicious payloads. Understand assembly, debuggers, and behavioral analysis.</p>
+                        <div class="domain-meta">
+                            <span><i class="ri-time-line"></i> 12 Weeks</span>
+                            <span>Ghidra, Assembly, Sandbox</span>
+                        </div>
+                        <a href="#" class="btn btn-outline w-100">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Roadmap Section -->
+        <section id="roadmap" class="roadmap section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Learning Roadmap</h2>
+                    <p>A step-by-step journey from absolute beginner to industry professional.</p>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Step 1 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ri-computer-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Stage 1</span>
+                            <h3>IT & Networking Fundamentals</h3>
+                            <p>Understand how computers communicate. TCP/IP, OSI Model, DNS, HTTP, and basic Linux command line.</p>
+                            <span class="difficulty beginner">Beginner</span>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ri-code-box-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Stage 2</span>
+                            <h3>Scripting & Security Tools</h3>
+                            <p>Learn Python and Bash for automation. Get familiar with Nmap, Wireshark, and Git.</p>
+                            <span class="difficulty intermediate">Intermediate</span>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ri-window-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Stage 3</span>
+                            <h3>Web Application Security</h3>
+                            <p>Master the OWASP Top 10. Learn to use Burp Suite to intercept traffic and find web vulnerabilities.</p>
+                            <span class="difficulty intermediate">Intermediate</span>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ri-server-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Stage 4</span>
+                            <h3>Network Penetration & Active Directory</h3>
+                            <p>Exploit network protocols, learn Windows internals, and practice AD exploitation (BloodHound, Mimikatz).</p>
+                            <span class="difficulty advanced">Advanced</span>
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                    <div class="timeline-item reveal">
+                        <div class="timeline-icon"><i class="ri-medal-line"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Stage 5</span>
+                            <h3>OSCP Preparation & Cloud</h3>
+                            <p>Tackle advanced CTFs, privilege escalation, and modern cloud/container security architecture.</p>
+                            <span class="difficulty expert">Expert</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Section -->
+        <section id="tools" class="tools section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Popular Security Tools</h2>
+                    <p>Master the industry-standard toolkit.</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <div class="tool-card reveal">
+                        <div class="tool-header">
+                            <h4>Burp Suite</h4>
+                            <i class="ri-star-line fav-icon"></i>
+                        </div>
+                        <span class="tool-category">Web Proxy</span>
+                        <p>The premier tool for web application security testing and vulnerability scanning.</p>
+                    </div>
+                    <div class="tool-card reveal" style="transition-delay: 0.1s;">
+                        <div class="tool-header">
+                            <h4>Nmap</h4>
+                            <i class="ri-star-line fav-icon"></i>
+                        </div>
+                        <span class="tool-category">Network Scanner</span>
+                        <p>The industry standard for network discovery, port scanning, and vulnerability detection.</p>
+                    </div>
+                    <div class="tool-card reveal" style="transition-delay: 0.2s;">
+                        <div class="tool-header">
+                            <h4>Wireshark</h4>
+                            <i class="ri-star-line fav-icon"></i>
+                        </div>
+                        <span class="tool-category">Packet Analyzer</span>
+                        <p>Deep dive into network protocols by capturing and analyzing live network traffic.</p>
+                    </div>
+                    <div class="tool-card reveal">
+                        <div class="tool-header">
+                            <h4>Metasploit</h4>
+                            <i class="ri-star-line fav-icon"></i>
+                        </div>
+                        <span class="tool-category">Exploitation</span>
+                        <p>The world's most used penetration testing framework to verify vulnerabilities.</p>
+                    </div>
+                    <div class="tool-card reveal" style="transition-delay: 0.1s;">
+                        <div class="tool-header">
+                            <h4>Hashcat</h4>
+                            <i class="ri-star-line fav-icon"></i>
+                        </div>
+                        <span class="tool-category">Password Cracker</span>
+                        <p>The world's fastest and most advanced password recovery utility.</p>
+                    </div>
+                    <div class="tool-card reveal" style="transition-delay: 0.2s;">
+                        <div class="tool-header">
+                            <h4>BloodHound</h4>
+                            <i class="ri-star-line fav-icon"></i>
+                        </div>
+                        <span class="tool-category">AD Recon</span>
+                        <p>Visualize and analyze Active Directory privilege relationships and attack paths.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats section bg-primary text-white">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box reveal fade-up">
+                        <h2 class="counter" data-target="10000">0</h2>
+                        <span>+</span>
+                        <p>Students Enrolled</p>
+                    </div>
+                    <div class="stat-box reveal fade-up" style="transition-delay: 0.1s;">
+                        <h2 class="counter" data-target="100">0</h2>
+                        <span>+</span>
+                        <p>Security Tools</p>
+                    </div>
+                    <div class="stat-box reveal fade-up" style="transition-delay: 0.2s;">
+                        <h2 class="counter" data-target="250">0</h2>
+                        <span>+</span>
+                        <p>Articles & Labs</p>
+                    </div>
+                    <div class="stat-box reveal fade-up" style="transition-delay: 0.3s;">
+                        <h2 class="counter" data-target="50">0</h2>
+                        <span>+</span>
+                        <p>Career Roadmaps</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources & Tabs -->
+        <section id="resources" class="resources section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Learning Resources</h2>
+                    <p>Curated platforms, books, and environments for continuous practice.</p>
+                </div>
+                
+                <div class="tabs-container reveal">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="practice">Practice Sites</button>
+                        <button class="tab-btn" data-tab="courses">Courses</button>
+                        <button class="tab-btn" data-tab="certifications">Certifications</button>
+                    </div>
+                    
+                    <div class="tabs-content">
+                        <!-- Tab 1 -->
+                        <div class="tab-pane active" id="practice">
+                            <div class="resource-grid">
+                                <a href="#" class="resource-card">
+                                    <h4>TryHackMe</h4>
+                                    <p>Gamified cyber security training for all levels.</p>
+                                </a>
+                                <a href="#" class="resource-card">
+                                    <h4>Hack The Box</h4>
+                                    <p>Advanced penetration testing labs and challenges.</p>
+                                </a>
+                                <a href="#" class="resource-card">
+                                    <h4>PortSwigger Academy</h4>
+                                    <p>Free, comprehensive web security training.</p>
+                                </a>
+                                <a href="#" class="resource-card">
+                                    <h4>OverTheWire</h4>
+                                    <p>Wargames to learn Linux and security concepts.</p>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Tab 2 -->
+                        <div class="tab-pane" id="courses">
+                            <div class="resource-grid">
+                                <a href="#" class="resource-card">
+                                    <h4>Cisco Skills for All</h4>
+                                    <p>Free foundational networking and security courses.</p>
+                                </a>
+                                <a href="#" class="resource-card">
+                                    <h4>TCM Security</h4>
+                                    <p>Practical Ethical Hacking and real-world skills.</p>
+                                </a>
+                            </div>
+                        </div>
+                        <!-- Tab 3 -->
+                        <div class="tab-pane" id="certifications">
+                            <div class="resource-grid">
+                                <div class="cert-card">
+                                    <h4>CompTIA Security+</h4>
+                                    <span class="difficulty beginner">Foundational</span>
+                                    <p>Validates core knowledge required for any cybersecurity role.</p>
+                                </div>
+                                <div class="cert-card">
+                                    <h4>OffSec OSCP</h4>
+                                    <span class="difficulty advanced">Advanced</span>
+                                    <p>The industry gold-standard practical penetration testing certification.</p>
+                                </div>
+                                <div class="cert-card">
+                                    <h4>CISSP</h4>
+                                    <span class="difficulty expert">Management</span>
+                                    <p>Premier certification for security leadership and architecture.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="accordion reveal">
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">Do I need to know programming to start? <i class="ri-arrow-down-s-line"></i></button>
+                        <div class="accordion-content">
+                            <p>No, you can start with basic IT and networking concepts. However, as you progress, learning a scripting language like Python and basic Bash will become essential for automation and advanced concepts.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">Which operating system should I use? <i class="ri-arrow-down-s-line"></i></button>
+                        <div class="accordion-content">
+                            <p>While you can study theory on any OS, practical cybersecurity work relies heavily on Linux. We recommend setting up a virtual machine with Kali Linux or Ubuntu to follow along with the labs safely.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">Are these resources completely free? <i class="ri-arrow-down-s-line"></i></button>
+                        <div class="accordion-content">
+                            <p>BirCyber provides structured roadmaps and aggregates free resources. Some external platforms linked (like HTB VIP or professional certifications) may require paid subscriptions, but the core path can be completed using free tiers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-alt">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal fade-right">
+                        <h2>Get in Touch</h2>
+                        <p>Have questions about the roadmap, or want to contribute to BirCyber? Send us a message.</p>
+                        <ul class="contact-list">
+                            <li><i class="ri-mail-line"></i> hello@bircyber.com</li>
+                            <li><i class="ri-map-pin-line"></i> Kathmandu, Nepal</li>
+                        </ul>
+                        <div class="social-links mt-4">
+                            <a href="#"><i class="ri-github-fill"></i></a>
+                            <a href="#"><i class="ri-linkedin-fill"></i></a>
+                            <a href="#"><i class="ri-twitter-x-line"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container reveal fade-left">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="How can we help?">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="4" required placeholder="Your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Message <i class="ri-send-plane-fill"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="ri-shield-keyhole-fill"></i>
+                    <span>BirCyber</span>
+                </a>
+                <p>Learn Cybersecurity Through Practice. Your premier guide to mastering real-world security skills.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#domains">Domains</a></li>
+                    <li><a href="#roadmap">Roadmap</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#tools">Security Tools</a></li>
+                    <li><a href="#resources">Practice Sites</a></li>
+                    <li><a href="#resources">Certifications</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Updated</h4>
+                <p>Get the latest cybersecurity news and roadmaps directly in your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary"><i class="ri-arrow-right-line"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container border-top">
+            <p>&copy; 2026 BirCyber. All rights reserved.</p>
+            <p>Designed and Developed by <strong>Biraj Khatri</strong></p>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
